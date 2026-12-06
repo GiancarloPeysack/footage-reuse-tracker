@@ -1,0 +1,8 @@
+{
+  "clip": "desk_front_02.mov",
+  "summary": "Same desk, same camera, another day. Reads as the same shot on screen.",
+  "runs": [
+    [0.0, 18.0, "typing, head down", "good", ["desk", "front", "day", "typing", "face"], "top third: wall", "desk-front"],
+    [18.0, 22.0, "phone rings, looks away", "bad (distracted)", ["desk", "front", "day", "phone"], "", "desk-front"]
+  ]
+}

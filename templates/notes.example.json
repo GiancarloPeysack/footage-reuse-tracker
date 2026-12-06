@@ -1,0 +1,11 @@
+{
+  "clip": "desk_front_01.mov",
+  "summary": "Me at the desk, front camera, daylight. 40 s take.",
+  "runs": [
+    [0.0, 3.0, "sits down, adjusts the chair", "bad (moving into frame)", ["desk", "front", "day", "sitting-down"], "", "desk-front"],
+    [3.0, 14.0, "typing, eyes on the laptop, steady", "good", ["desk", "front", "day", "typing", "face"], "top third: wall", "desk-front"],
+    [14.0, 16.5, "looks off camera, blinks", "bad (eyes closed)", ["desk", "front", "day"], "", "desk-front"],
+    [16.5, 30.0, "reads the screen, small nod, types again", "good", ["desk", "front", "day", "typing", "face", "thinking"], "top third: wall", "desk-front"],
+    [30.0, 40.0, "leans back, stretches", "ok (soft focus)", ["desk", "front", "day"], "", "desk-front"]
+  ]
+}

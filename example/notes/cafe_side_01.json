@@ -1,0 +1,9 @@
+{
+  "clip": "cafe_side_01.mov",
+  "summary": "Cafe table, side angle, headphones.",
+  "runs": [
+    [0.0, 2.0, "camera settles", "bad (shaky)", ["cafe", "side"], "", "cafe-side"],
+    [2.0, 15.0, "typing in headphones, profile", "good", ["cafe", "side", "typing", "headphones"], "left half: window", "cafe-side"],
+    [15.0, 24.0, "sips coffee, looks at the screen", "good", ["cafe", "side", "coffee", "thinking"], "left half: window", "cafe-side"]
+  ]
+}

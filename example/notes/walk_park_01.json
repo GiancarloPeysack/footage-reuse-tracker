@@ -1,0 +1,7 @@
+{
+  "clip": "walk_park_01.mov",
+  "summary": "Walking in the park, phone on a stick, talking to camera.",
+  "runs": [
+    [0.0, 25.0, "walks and talks to camera, trees behind", "good", ["park", "selfie", "walking", "talking", "face"], "top: trees", "park-walk"]
+  ]
+}
